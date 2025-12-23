@@ -1,0 +1,17 @@
+# Node
+node_modules/
+
+# Playwright
+playwright-report/
+test-results/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+
+# Environment
+.env
+
+# IDE
+.vscode/
+.idea/
